@@ -6,7 +6,7 @@
 
 ---
 
-I bring a visual design background into front-end development, translating Figma and design systems into production interfaces with Webflow, React and GSAP. Right now I'm moving toward a deeper, code-driven practice: stronger JavaScript and TypeScript fundamentals, React, and AI-assisted workflows.
+I bring a visual design background into front-end development, translating Figma and design systems into production interfaces with Webflow, React and GSAP. These days I'm pushing further into engineering: deeper JavaScript and TypeScript, React architecture, and AI-assisted workflows.
 
 ### 🛠 Stack
 
@@ -16,7 +16,7 @@ I bring a visual design background into front-end development, translating Figma
 
 Also: GSAP · Design systems · AI-assisted development and MCP tooling · Automation
 
-### 📚 Currently learning
+### 🎯 Current focus
 
-- **[40 Days of JavaScript](https://github.com/eumateusvidal/40-days-of-javascript)**: a public log of my daily progress
+- **[40 Days of JavaScript](https://github.com/eumateusvidal/40-days-of-javascript)**: going deeper into the language's internals, logged publicly
 - TypeScript, React and front-end architecture
